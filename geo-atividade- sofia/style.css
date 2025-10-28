@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #e8e4ff;
+  color: #333;
+}
+
+h1 {
+  color: #5a2ca0;
+  margin-top: 10px;
+}
+
+#map {
+  height: 80vh;
+  width: 90%;
+  margin: 20px auto;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
